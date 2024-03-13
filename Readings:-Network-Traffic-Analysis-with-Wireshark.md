@@ -5,7 +5,6 @@ What does “OSI” stand for?
 OSI or open system interconnection, is the process of transmitting data between computers. It is divided into 7 seven layers.
 List the 7 layers of the OSI model and what each one is responsible for.
 The seven layers are:
-
 Physical Layer
 It is responsible for connection between devices. The information is in the form of bits, send the signal to the Data link layer in the shape of 0s and 1s.
 Data Link Layer
@@ -13,16 +12,13 @@ The main function is to make sure data transfer is error-free from one node to a
 DTL is divided in two layers:
 Logical Link Control (LLC) it controls the synchronization, multiplexing, flow control, and error checking functions
 Media Access Control (MAC) is the identification number for the hardware.
-
 Network Layer
 Transmits data from one host to another located in different networks, also selects the sorter path to transmit the packet. The sender and receiver’s IP addresses are placed in the header, through layer protocols.
 Transport Layer
 This layer provides services to the network layer and application layer. The data is named by Segments. It is responsible for end-to-end delivery of complete messages, and re-transmits the data if it detects an error. Transport layer header includes an address called port address, that makes sure that the message is delivered to the correct process.Transport layer is operated by the Operating System, and communicates with the Application Layer by making system calls.
 Device or Protocol used on this layer TCP, UDP NetBIOS, PPTP.  
-
 Session Layer
 Establishes connection, maintenance of sessions, authentication and also ensures security.
-
 Presentation Layer
 The data from the application is extracted and manipulated in the format that is required by the network. Also reduces the number of bits that need to be transmitted on the network. 
 Application Layer
@@ -50,4 +46,3 @@ Things I want to know more about
 how to manipulate packages
 learn the commands of wireshark
 
-***
