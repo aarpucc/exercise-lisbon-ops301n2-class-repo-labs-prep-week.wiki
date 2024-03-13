@@ -1,0 +1,9 @@
+What went well, that I might forget if I don’t write down?
+* Layers of OSI Model
+* How to use WireShark in a deeper way 
+What did I learn today?
+* Some wireshark commands, their interpretation and use, the correlation between the analysis performed and the various OSI layers
+What should I do differently next time?
+* I have to be more focus on only one task, I currently try to do several things at the same time.
+What still puzzles me, or what do I need to ?
+* I need to develop tools to be more more efficient at studying.
