@@ -1,6 +1,6 @@
 =  Network scanning with NMAP  
 
-    == What is a port? Describe it with an analogy that would help a family member understand.
+== What is a port? Describe it with an analogy that would help a family member understand.
 A port is a virtual location where networking communication starts and ends, they can be of 3 kinds, open, filtered and closed.
     == What does a port scanner send to a port to check the current status?
 A port scanner is a computer program that checks network ports, they can be of 3 types, open, closed or filtered, so a port scanner does is send a packet of network data to a port to check how it is your status, i.e. if there is open, closed or filtered
