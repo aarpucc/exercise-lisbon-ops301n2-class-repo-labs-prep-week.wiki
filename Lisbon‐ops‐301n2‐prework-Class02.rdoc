@@ -11,17 +11,23 @@ Are, three possible responses:
 * Filtered, dropped, blocked the computer don't send any response.
 == What is the difference between TCP and UDP?
 * TCP (transmission control protocol) is one of the protocols of the transport layer of the computer network of the OSI model. It checks that data has been sent and that it has been delivered in the correct sequence, between two connection points to allow them to connect to each other, i.e. it establishes a connection 3 or 4 times to allow authentication and ensure that all the packets have been delivered, this process is known as hanshake. The process begins with the client sending a packet with a SYN flag and a segment with a value (a+1), in response the server sends a packet with a SYNACK flag, which contains a segment from the client with the value a+1 and another random number with the value b+1, to finish the process the client sends an ACK flag again with the segment with the value a+1 and the value b+1, this process makes TCP more reliable than UDP.  
-UDP (User Datagram Protocol) it is protocol that is not as reliable as TCP, i.e. there is no need for a handshake in order to make a connection, this situation allows for a much faster connection but data loss is also more frequent, however it is extremely useful essentially for streming. 
+* UDP (User Datagram Protocol) it is protocol that is not as reliable as TCP, i.e. there is no need for a handshake in order to make a connection, this situation allows for a much faster connection but data loss is also more frequent, however it is extremely useful essentially for streming. 
 
     Common Ports
 
     List and describe the ports used for the following:
 == Telnet
+*
 == SSH (Secure Socket Shell) 
 * It is a security protocol that allows users make changes on web sites and servers using a secure and simple connection using cryptography.
 == DNS (Domain name security) This is where the registration of website names and their associated IP addresses is located. This registration facilitates the transfer of data between computers and allows access to the internet. Thus, the DNS is the interface between the various computers using IPs to establish connections, that is, it correlates the computer language (binary) with the alphabet code that is what humans interpret, allowing the interaction of these different levels of abstraction.
-== SMTP (simple Mail TRansfer Protocol) It is a internet protocol that belongs to application layer and connect machines , helps delivering emails, smtp works between mail servers such as gmail or hotmail, i.e. the client has an application that sends the email to its server, then the smtp protocol ensures that it is sent to the host's mail server, which stores it until the recipient reads the email. 
-== HTTP (HyperText Transmission Protocol) It is a connectionless protocol, meaning the websites created are on servers in the format of text, images and other types. the client connects to the server and sends an http request to the desired page, the server receives the request and sends the desired page to the browser and the connection is disconnected, however the browser looks for other elements (images, texts, etc.) to display , however, for each element additional connections and http requests are made to the server in order to allow the browser to load all elements on the browser page. 
-== HTTPS 
-== RDP  
+== SMTP (simple Mail TRansfer Protocol)
+* It is a internet protocol that belongs to application layer and connect machines , helps delivering emails, smtp works between mail servers such as gmail or hotmail, i.e. the client has an application that sends the email to its server, then the smtp protocol ensures that it is sent to the host's mail server, which stores it until the recipient reads the email. 
+== HTTP (HyperText Transmission Protocol)
+* It is a connectionless protocol, meaning the websites created are on servers in the format of text, images and other types. the client connects to the server and sends an http request to the desired page, the server receives the request and sends the desired page to the browser and the connection is disconnected, however the browser looks for other elements (images, texts, etc.) to display , however, for each element additional connections and http requests are made to the server in order to allow the browser to load all elements on the browser page. 
+== HTTPS
+* 
+== RDP
+*  
 == Ping 
+*
