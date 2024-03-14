@@ -17,17 +17,18 @@ Are, three possible responses:
 
     List and describe the ports used for the following:
 == Telnet
-*
+* The data is encoded by specific software that allows the use of several ports defined by the user. When we connect to a remote computer we are asked for a login and password.
 == SSH (Secure Socket Shell) 
-* It is a security protocol that allows users make changes on web sites and servers using a secure and simple connection using cryptography.
-== DNS (Domain name security) This is where the registration of website names and their associated IP addresses is located. This registration facilitates the transfer of data between computers and allows access to the internet. Thus, the DNS is the interface between the various computers using IPs to establish connections, that is, it correlates the computer language (binary) with the alphabet code that is what humans interpret, allowing the interaction of these different levels of abstraction.
+* It is a security protocol that allows users make changes on web sites and servers using a secure and simple connection using cryptography. uses port 22.
+== DNS (Domain name security) 
+* This is where the registration of website names and their associated IP addresses is located. This registration facilitates the transfer of data between computers and allows access to the internet. Thus, the DNS is the interface between the various computers using IPs to establish connections, that is, it correlates the computer language (binary) with the alphabet code that is what humans interpret, allowing the interaction of these different levels of abstraction.
 == SMTP (simple Mail TRansfer Protocol)
 * It is a internet protocol that belongs to application layer and connect machines , helps delivering emails, smtp works between mail servers such as gmail or hotmail, i.e. the client has an application that sends the email to its server, then the smtp protocol ensures that it is sent to the host's mail server, which stores it until the recipient reads the email. 
 == HTTP (HyperText Transmission Protocol)
 * It is a connectionless protocol, meaning the websites created are on servers in the format of text, images and other types. the client connects to the server and sends an http request to the desired page, the server receives the request and sends the desired page to the browser and the connection is disconnected, however the browser looks for other elements (images, texts, etc.) to display , however, for each element additional connections and http requests are made to the server in order to allow the browser to load all elements on the browser page. 
-== HTTPS
-* 
-== RDP
-*  
+== HTTPS (HyperText Transmission Protocol Secure)
+* It is identical to the https protocol but is more secure because the connection is encrypted (by the SSL secure socket protocol) between the server and the browser so that the user can enter information (e.g. passwords) safely.
+== RDP (remote desktop protocol)
+*  allows you to use a desktop computer remotely, uses port 3389
 == Ping 
-*
+* It works by sending ICMP(internet control message protocol), this allows you to check connectivity between two hosts, this protocol is located at the network layer and is used to check losses and delays within a network by sending icmp packets (echo request) to a machine and waiting for a response message (echo reply). 
