@@ -1,6 +1,6 @@
 Bruno Fernandes 13.03.2024
 
-Layers of OSI Model
+* Layers of OSI Model
 What does “OSI” stand for?
 OSI or open system interconnection, is the process of transmitting data between computers. It is divided into 7 seven layers.
 List the 7 layers of the OSI model and what each one is responsible for.
