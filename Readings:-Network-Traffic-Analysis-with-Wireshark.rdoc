@@ -35,7 +35,7 @@ Is a tool that allows capturing network packages that professionals can use for 
 = What is a packet?
 It is a unit of data in a typical Ethernet network.
 What 3 high-level things does Wireshark accomplish? How could these be used for nefarious purposes? For benevolent purposes?
-	* The three high level things does Wireshark accomplish are:
+=  The three high level things does Wireshark accomplish are:
 == Packet capture: wireshark in real time grabs streams thousands of packets at time.
 == Filtering: Wireshark splits random data in real time using filters. This allows us to obtain only the information we need.
 == Visualization: Wireshark allows you to view entire conversations and network flows.
