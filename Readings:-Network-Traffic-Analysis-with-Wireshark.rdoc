@@ -14,8 +14,8 @@ DTL is divided in two layers:
 Media Access Control (MAC) is the identification number for the hardware.
 === Network Layer
 Transmits data from one host to another located in different networks, also selects the sorter path to transmit the packet. The sender and receiver’s IP addresses are placed in the header, through layer protocols.
-Transport Layer
-=== This layer provides services to the network layer and application layer. The data is named by Segments. It is responsible for end-to-end delivery of complete messages, and re-transmits the data if it detects an error. Transport layer header includes an address called port address, that makes sure that the message is delivered to the correct process.Transport layer is operated by the Operating System, and communicates with the Application Layer by making system calls.
+=== Transport Layer
+This layer provides services to the network layer and application layer. The data is named by Segments. It is responsible for end-to-end delivery of complete messages, and re-transmits the data if it detects an error. Transport layer header includes an address called port address, that makes sure that the message is delivered to the correct process.Transport layer is operated by the Operating System, and communicates with the Application Layer by making system calls.
 === Device or Protocol used on this layer TCP, UDP NetBIOS, PPTP.  
 Session Layer
 Establishes connection, maintenance of sessions, authentication and also ensures security.
