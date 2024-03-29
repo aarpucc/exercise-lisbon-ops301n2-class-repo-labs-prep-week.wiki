@@ -10,8 +10,8 @@ It is responsible for connection between devices. The information is in the form
 === Data Link Layer
 The main function is to make sure data transfer is error-free from one node to another, over the physical layer, and provides the logic for the data link as it controls the synchronization, multiplexing, and flow control. When a package arrives in a network it is the responsibility of the Data Link Layer to transmit it to the host using its MAC address.
 DTL is divided in two layers:
-=== Logical Link Control (LLC) it controls the synchronization, multiplexing, flow control, and error checking functions
-Media Access Control (MAC) is the identification number for the hardware.
+* Logical Link Control (LLC) it controls the synchronization, multiplexing, flow control, and error checking functions
+* Media Access Control (MAC) is the identification number for the hardware.
 === Network Layer
 Transmits data from one host to another located in different networks, also selects the sorter path to transmit the packet. The sender and receiver’s IP addresses are placed in the header, through layer protocols.
 === Transport Layer
