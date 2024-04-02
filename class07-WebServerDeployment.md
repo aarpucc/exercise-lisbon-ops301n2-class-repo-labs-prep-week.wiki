@@ -1,0 +1,6 @@
+### What are some common use cases for NGINX?
+NGINX is open source software for web serving, however in addition to its http server capabilities, it can function as a proxy server for email and a reverse proxy and load balancer for http, tcp and udp servers.
+### How does NGINX handle tasks that could slow down the web server?
+NGINX can handle multiple connections at the same time it can be placed between a client and a second server to speed up the web, it can be very efficient by handling tasks that slow down the web server, such as negotiating SSL/TLS or compressing and storing content cached to improve performance.
+### Describe, as if to a non-technical friend how to actually pronounce “NGINX”, and why an org might choose to use it.
+NGINX and NGINX plus are the best web server solutions for organizations firstly because they are open source, secondly because they can manage the load, be a web server, api gateway and reverse proxy in a single software designed for cloud architectures helping thus accelerating IT infrastructure and application modernization, in addition to being reliable and containing robust security. It also offers when using documentation and various e-books. 
