@@ -19,5 +19,19 @@ is a hardware device that passively captures traffic from a network. It normally
 * is expensive
 * no visibility of intra-switch traffic
 ## What types of network devices can support network traffic mirroring?
+### Switches:
+Managed switches often support port mirroring functionality, allowing you to mirror traffic from one or more ports to another designated port.
+### Routers: 
+Some advanced routers offer port mirroring capabilities, although this feature may not be as common as in switches.
+### Firewalls:
+Next-generation firewalls and other advanced firewall devices may support traffic mirroring for monitoring and analysis purposes.
+### TAPs (Test Access Points): 
+These are specialized devices that are specifically designed for network traffic monitoring and analysis. They can passively monitor and forward network traffic to analysis tools without introducing latency or affecting network performance.
+### Network Monitoring Tools and Appliances:
+Dedicated network monitoring appliances or software applications often have the ability to capture and analyze network traffic. They may leverage port mirroring functionality on switches or other network devices to capture the necessary traffic.
+### Network Load Balancers:
+Some advanced load balancers may support traffic mirroring for monitoring the health and performance of servers behind the load balancer.
+### Network Intrusion Detection/Prevention Systems (IDS/IPS): IDS/IPS devices may utilize port mirroring to monitor network traffic for suspicious patterns or activities.
 ## How can network traffic mirroring be used for network security?
+
 ## Are there any legal or ethical considerations when using network traffic mirroring?
