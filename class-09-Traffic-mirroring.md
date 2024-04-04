@@ -32,6 +32,8 @@ Dedicated network monitoring appliances or software applications often have the 
 ### Network Load Balancers:
 Some advanced load balancers may support traffic mirroring for monitoring the health and performance of servers behind the load balancer.
 ### Network Intrusion Detection/Prevention Systems (IDS/IPS): IDS/IPS devices may utilize port mirroring to monitor network traffic for suspicious patterns or activities.
+        *source chatgpt
 ## How can network traffic mirroring be used for network security?
-
+Allows you to monitor traffic crossing networks and identify possible cyber attacks in critical workplaces, for example web servers or databases, earlier.
 ## Are there any legal or ethical considerations when using network traffic mirroring?
+Yes, there are laws designed to protect privacy online. They apply to both private entities and governments. Laws follow a basic pattern. Fundamentally, certain types of network monitoring and data access are prohibited, meaning people who violate prohibitions imposed by third-party content can be sued by the people whose privacy they invade.
