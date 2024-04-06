@@ -7,4 +7,4 @@
 The administrator should mention the local database of the device as a backup, in the method list to implement AAA.
 ### What is the role of the NAS in the AAA implementation using an ACS server? Use a diagram.
 
-[diagram](https://app.diagrams.net/?src=about#Aaarpucc%2Flabclass05%2Fmain%2Fnull%2FUntitled%20Diagram.drawio#%7B%22pageId%22%3A%22RHWuExBthj_on4bjZEoH%22%7D)
+[diagram of NAS using ACS server](https://app.diagrams.net/?src=about#Aaarpucc%2Flabclass05%2Fmain%2Fnull%2FUntitled%20Diagram.drawio#%7B%22pageId%22%3A%22RHWuExBthj_on4bjZEoH%22%7D)
