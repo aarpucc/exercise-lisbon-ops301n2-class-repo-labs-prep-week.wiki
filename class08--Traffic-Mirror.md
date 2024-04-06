@@ -19,6 +19,4 @@ The encryption algorithms used in RADIUS is done through the use of several prot
 * EAP (Extensible Authentication Protocol): EAP is often used within RADIUS for authentication. Depending on the EAP method being used, different encryption mechanisms can be employed. For example:
 EAP-TLS (EAP Transport Layer Security) uses TLS for encryption and EAP-PEAP (Protected Extensible Authentication Protocol) typically uses TLS for secure tunneling.
 * MS-CHAP (Microsoft Challenge-Handshake Authentication Protocol): While not recommended due to known vulnerabilities, MS-CHAP is still used in some environments. MS-CHAP v2 includes mutual authentication and encryption using the Microsoft Point-to-Point Encryption (MPPE) protocol, which employs RC4 stream cipher.
-
-***
 (gpt source)
