@@ -5,4 +5,4 @@ I learn how to configure a VPC and the most important components like CPU, stora
 ### What should I do differently next time?
 I have to be more efficient and objective doing Lab work.
 ### What still puzzles me, or what do I need to learn more about?
-I need to read more documents about VPC.
+I need to read more documents about VPC. 
