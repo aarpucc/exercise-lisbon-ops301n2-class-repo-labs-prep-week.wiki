@@ -3,5 +3,13 @@ A domain controller provides network administrators with a way to manage a large
 ### What is the benefit of being able to login with the same username and password on any computer joined to the domain? What are the security risks?
 In terms of security, domain accounts have tight password policies and access permissions can be managed centrally for resources such as files, printers and applications. This helps prevent unauthorized and controlled access by those who have authorization.
 ### Describe how group policies are used in domains?
-
+Group Policies are a powerful tool for administrators to manage and enforce configurations, security settings, and software deployments, they can control everything. How policy groups are used in domains:
+* Centralized Management allows administrators to define policies that apply to specific users or computers or to entire organizational units.
+* Policy Application: when a computer or user logs into the domain, it retrieves and applies the appropriate group policies based on its location within the AD hierarchy.
+* Security Settings: are used to enforce security settings such as password policies, account lockout policies, firewall settings, and encryption requirements, so all computers have a security standard.
+* Desktop Customization: can be used to customize the desktop environment for users.
+* Software Installation and Updates: is used to deploy and manage software installations and updates across the network, depending on the needs of the domain.
+* Restrictions and Controls: can enforce restrictions and controls on users and computers, such as preventing access to specific websites, restricting access to certain system resources, or controlling which devices can be connected to the network. 
+* Auditing and Reporting: Administrators can generate reports to identify which policies are applied, which configurations exist in the domain and monitor which machines have this configuration and under what circumstances.
 ### In what other ways can you think of that domains could be used beyond what was presented in the reading?
+Domains allow resource sharing and collaboration between users within an organization authorized to use the same domain. Domains also allow the administrator to manage their own identity to access integrated cloud services using their domain access credentials. Domains within VPNs facilitate remote access to an organization's resources. It also allows centralized resource management, communication and collaboration between remote teams.
